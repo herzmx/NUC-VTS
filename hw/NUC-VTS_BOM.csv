@@ -1,0 +1,7 @@
+Comment,Designator,Footprint,LCSC
+Conn_01x09,CN1,CONN-TH_B9P-SHF-1AA-LF-SN,C160364
+VOL,RV1,Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical,C470296
+DEMAG,SW1,Button_Switch_THT:SW_PUSH_6mm,C139754
+TEST,SW2,Button_Switch_THT:SW_PUSH_6mm,C139754
+SERVICE 1,SW3,Button_Switch_THT:SW_PUSH_6mm,C139754
+SERVICE 2,SW4,Button_Switch_THT:SW_PUSH_6mm,C139754
